@@ -1,0 +1,4 @@
+{
+  "extension.description": "CodeScale counts lines of code in any folder, with gitignore support, file type filters, and presets for tests and generated files.",
+  "command.open.title": "Count Lines of Code"
+}

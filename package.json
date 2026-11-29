@@ -1,0 +1,67 @@
+{
+  "name": "codescale",
+  "displayName": "CodeScale",
+  "description": "%extension.description%",
+  "version": "0.1.0",
+  "publisher": "local-tools",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wei45955/CodeScale.git"
+  },
+  "homepage": "https://github.com/wei45955/CodeScale#readme",
+  "bugs": {
+    "url": "https://github.com/wei45955/CodeScale/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "codescale",
+    "loc",
+    "lines of code",
+    "行数",
+    "统计"
+  ],
+  "activationEvents": [
+    "onCommand:codeScale.open"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeScale.open",
+        "title": "%command.open.title%",
+        "category": "CodeScale"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "codeScale.open",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation@9"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "smoke": "npm run compile && node scripts/smoke.js",
+    "package": "vsce package"
+  },
+  "dependencies": {
+    "ignore": "5.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "1.85.0",
+    "@vscode/vsce": "^4.1.0",
+    "typescript": "^5.9.3"
+  }
+}

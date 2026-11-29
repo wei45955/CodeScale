@@ -1,0 +1,4 @@
+{
+  "extension.description": "CodeScale 统计任意目录的代码行数，支持 .gitignore、文件后缀筛选以及测试与生成代码预设。",
+  "command.open.title": "统计代码行数"
+}
